@@ -1,0 +1,8 @@
+.qoder-state/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.tmp
+*.temp
+*.log
